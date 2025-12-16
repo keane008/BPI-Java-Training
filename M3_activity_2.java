@@ -61,7 +61,7 @@ public class M3_activity_2 {
 		pName = scanner.nextLine();
 		
 		products.add(pName);
-		System.out.print("Product added: " + pName);
+		System.out.println("Product added: " + pName);
 	}
 	public static void printProductCount() {
 		System.out.println("All Products: ");
